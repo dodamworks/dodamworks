@@ -1,11 +1,11 @@
 # Dodam
 
-We're an AI startup building software for work and creativity.
+We build AI services for everyday friction at work and in life.
 
-### What we're building
+### Products
 
-- **[Clipomi](https://clipomi.com)** — AI video creation, from longer videos to short clips.
-- **[Onyou Office](https://github.com/dodamworks/onyouoffice)** — a desktop office for documents, spreadsheets, presentations and more, with AI assistance.
-- **[ItaRouter](https://github.com/dodamworks/itarouter)** — an AI API gateway, currently in early development.
+- **[Onyou Office](https://onyouoffice.com)** ([GitHub](https://github.com/onyouoffice/onyouoffice)) — A free, open-source AI desktop office for `.docx`, `.xlsx`, `.pptx`, PDF, Markdown, and HTML on macOS, Windows, and Linux.
 
-[Visit dodam.pet](https://www.dodam.pet)
+---
+
+[dodam.pet](https://dodam.pet) · [support@dodam.pet](mailto:support@dodam.pet)
